@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Google Images</title>
+        <style>
+            #searchbutton {
+            margin: 25px 1% 2% 47%;
+            padding: 5px;
+            width: 125px; 
+            background-color: #ffffff7e;
+            border-color: #ffffffb4;
+            border-width: 0.5px;
+            }
+            #searchbar {
+            border-radius: 15px;
+            margin: 30px 1% 0 36%;
+            width: 450px;
+            height: 21.3333px;
+            padding: 10px;
+            text-align: left;
+            background-color: #ffffffb4;
+            border-width: 0.5px;
+        }
+        h1 {
+            color: #357bec;
+            text-align: center;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 240px 5% 0.25px 5%;
+            font-size: 65px;
+        }
+        h5 {
+            color: blue;
+            font-family: sans-serif;
+            text-align: right;
+            margin: 0.01% 2% 10px 905px;
+            font-size: 15px;
+        }
+        h6 {
+            color: #357bec;
+            font-family: sans-serif;
+            margin: 0.25px 5% 0.5px 905px;
+            font-size: 15px;
+        }
+        </style>
+    </head>
+    <body>
+        <h5>
+            <a href="file:///C:/Users/abenj/Downloads/search/abenjamin072007/index.html">Google Search</a>
+        </h5>
+        <h1>Google</h1>
+        <h6>Images</h6>
+        <form action="https://www.google.com/search">
+            <div>
+              <input type="text" name="q" id="searchbar">
+            </div>
+            <div>
+              <input type="submit" name="imgsearch" value="Google Search" id="searchbutton" formaction="https://www.google.com/search">
+              <input type="hidden" name="tbm" value="isch" formaction="https://www.google.com/search?&tbm=isch">
+              <!--found out about tbm=isch in https://www.reddit.com/r/webdevelopment/comments/1dkb1q3/how_to_determine_if_a_url_will_lead_to_google/-->
+            </div>
+        </form>
+    </body>
+</html>
