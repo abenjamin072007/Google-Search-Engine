@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Google Advanced Search</title>
+        <style>
+            #searchbutton {
+                background-color: #357bec;
+                color: white; 
+                width: 130px;
+                height: 20px;
+                padding: 10px 0 20px 0;
+                text-align: center;
+                margin: 20px 5% 10px 650px;   
+            }
+            input[type='text'] {
+                background-color: #ffffffb4;
+                border-width: 1px;
+                border-color: black;
+                text-align: left;
+                display: inline-block;
+                width: 500px;
+                height: 15px;
+                padding: 10px;
+            }
+            #as_q {
+                margin: 10px 5% 10px 105px;
+            }
+            #as_epq {
+                margin: 10px 5% 10px 35px;
+            }
+            #as_oq {
+                margin: 10px 5% 10px 80px;
+            }
+            #as_eq {
+                margin: 10px 5% 10px 70px;
+            }
+            h3 {
+                color: black;
+                font-family: Arial;
+                font-size: 25px;
+                margin: 50px 5% 10px 35px;
+            }
+            h4 {
+                color: red;
+                font-family: Arial;
+                font-size: 30px;
+                margin: 10px 5% 10px 35px;
+            }
+            h5 {
+                color: #357bec;
+                font-family: 'Segoe UI';
+                font-size: 20px;
+                text-align: left;
+            }
+            h6 {
+                color: blue;
+                font-family: sans-serif;
+                text-align: right;
+                margin: 0.25px 2% 10px 905px;
+                font-size: 15px;
+            }
+            label {
+                margin-left: 35px;
+                font-family: Arial;
+            }
+        </style>
+    </head>
+    <body>
+        <h5>Google</h5>
+        <h6>
+            <a href="file:///C:/Users/abenj/Downloads/search/abenjamin072007/index.html">Google Search</a>
+        </h6>
+        <h4>Advanced Search</h4>
+        <div>
+            <h3>Find pages with...</h3>
+        </div>
+        <form action="" id="form" method="GET">
+            <div>
+                <label for="all">all these words:</label>
+                <input type="text" name="as_q" id="as_q" placeholder="">
+            </div>
+            <div>
+                <label for="exact">this exact word or phrase:</label>
+                <input type="text" name="as_epq" id="as_epq" placeholder="">
+            </div>
+            <div>
+                <label for="any">any of these words:</label>
+                <input type="text" name="as_oq" id="as_oq" placeholder="">
+            </div>
+            <div>
+                <label for="exclude">none of these words:</label>
+                <input type="text" name="as_eq" id="as_eq" placeholder="">
+            </div>
+            <input type="submit" value="Advanced Search" id="searchbutton">
+            <script>
+                var allWords = document.getElementById("as_q").value;
+                var exactWords = document.getElementById("as_epq").value;
+                var anyWords = document.getElementById("as_oq").value;
+                var noWords = document.getElementById("as_eq").value;
+                function listen(event)
+                {   
+                    document.querySelector("form").action = link;
+                }
+                function submitForm(form, input) {
+                    form = document.getElementById("form");
+                    event.preventDefault();
+                    allWords = document.getElementById("as_q").value;
+                    exactWords = document.getElementById("as_epq").value;
+                    anyWords = document.getElementById("as_oq").value;
+                    noWords = document.getElementById("as_eq").value;
+                    input = 'https://www.google.com/search?as_q='+encodeURIComponent(allWords).replace(/%20/g, "+") + '&as_epq='+encodeURIComponent(exactWords).replace(/%20/g, "+") + '&as_oq='+encodeURIComponent(anyWords).replace(/%20/g, "+") + '&as_eq='+encodeURIComponent(noWords).replace(/%20/g, "+");
+                    form.setAttribute('action', input);
+                    form.submit();
+                }
+                document.getElementById("form").addEventListener("submit", submitForm);
+            </script>
+        </form>
+    </body>
+</html>
